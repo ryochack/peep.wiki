@@ -17,4 +17,6 @@ Welcome to the peep wiki!
 ![Follow Mode](images/demo_follow.gif)
 ## Highlighting on Follow Mode
 ![Highlighting on Follow Mode](images/demo_follow_hl.gif)
+## Text Line Wrapping
+![Text Line Wrapping](images/demo_wrapping.gif)
 
